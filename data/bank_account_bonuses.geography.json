@@ -2305,7 +2305,76 @@
       "geography_states": [
         "FL"
       ],
-      "geography_note": "MIDFLORIDA Credit Union membership eligibility required."
+      "geography_note": "MIDFLORIDA Credit Union field of membership (service-area page, 2026-11-28): live, work, worship or attend school in one of these 59 Florida counties: Alachua, Baker, Bradford, Brevard, Broward, Calhoun, Charlotte, Citrus, Clay, Collier, Columbia, DeSoto, Dixie, Duval, Flagler, Franklin, Gadsden, Gilchrist, Glades, Gulf, Hamilton, Hardee, Hendry, Hernando, Highlands, Hillsborough, Indian River, Jefferson, Lafayette, Lake, Lee, Leon, Levy, Liberty, Madison, Manatee, Marion, Martin, Miami-Dade, Monroe, Nassau, Okeechobee, Orange, Osceola, Palm Beach, Pasco, Pinellas, Polk, Putnam, St. Johns, St. Lucie, Sarasota, Seminole, Sumter, Suwannee, Taylor, Union, Volusia, Wakulla. Not every Florida resident qualifies, and residence is not the only route (work, worship or school in a listed county also qualifies); confirm membership manually.",
+      "geography_alternatives": "Work, worship or attend school in one of the 59 listed Florida counties (Florida residence not required); confirm membership with MIDFLORIDA.",
+      "revisions": [
+        {
+          "revised_on": "2026-11-28",
+          "task_id": "t_139322d9",
+          "changeset": "data/historical-audit/group-003.changes.json",
+          "source_url": "https://www.midflorida.com/about-us/service-area",
+          "quoted_supporting_evidence": "We are proud to serve individuals and businesses who live, work, worship or attend school in the counties featured below.",
+          "reason": "Historical audit group 003 reviewed change (restriction_review geography_note): the generic membership caveat narrows to the service-area page's field of membership with the full list of 59 counties. The FL rule is unchanged and every FL person stays needs-review; the out-of-state work/worship/school route is added as geography_alternatives (needs-review, never eligible).",
+          "previous_geography_note": "MIDFLORIDA Credit Union membership eligibility required.",
+          "candidate_task_id": "t_96e20c38",
+          "previous_geography_alternatives": null
+        }
+      ]
+    },
+    {
+      "offer_id": "4front-credit-union-straight4ward-rewards-checking-400",
+      "bank_name": "4Front Credit Union",
+      "account_name": "Straight4ward Rewards Checking",
+      "geography_scope": "personal applicant membership field (Michigan route plus non-residence routes)",
+      "source_url": "https://www.4frontcu.com/resources/faq",
+      "quoted_supporting_evidence": "Live, work, worship, or attend school in the state of Michigan, or be an immediate family member of an existing member of 4Front Credit Union",
+      "evidence_method": "Historical audit group 003 (t_96e20c38; reconciled t_139322d9): first-party membership FAQ captured 2026-11-28 by the authorized Hermes Chrome audit. Michigan is the supported state route; the work/worship/school and family routes are recorded in geography_note, so Michigan residence is not asserted as mandatory and a Michigan match stays needs-review.",
+      "verified_first_party": true,
+      "verified_on": "2026-11-28",
+      "geography": "included_states",
+      "geography_states": [
+        "MI"
+      ],
+      "geography_note": "4Front Credit Union membership (FAQ, 2026-11-28): live, work, worship, or attend school in the state of Michigan, or be an immediate family member of an existing member of 4Front Credit Union. Michigan residence is one qualifying route, not a stated requirement; work, worship or school in Michigan or immediate family of a member can qualify a non-Michigan resident (confirm with the credit union).",
+      "geography_alternatives": "Work, worship or attend school in Michigan (Michigan residence not required); or be an immediate family member of an existing 4Front Credit Union member (not verified by the app; confirm with the credit union)."
+    },
+    {
+      "offer_id": "first-merchants-mich-business-300",
+      "bank_name": "First Merchants Bank",
+      "account_name": "Basic Business Checking - MICH-BUS ($5,000 tier)",
+      "geography_scope": "business primary location (campaign targeting inference; not household residence)",
+      "source_url": "https://www.firstmerchants.com/switch-mibus",
+      "quoted_supporting_evidence": "With First Merchants, you’ll get a stable partner who knows Michigan businesses and Michigan banking.",
+      "evidence_method": "Historical audit group 003 (t_96e20c38; reconciled t_139322d9): first-party MICH-BUS campaign page captured 2026-11-28 (the Michigan campaign targeting itself is verified first-party). The MI business-location rule is an inference from that targeting: the terms and the business account agreement state no residence or business-location rule, the page's contact form offers Indiana, Michigan or Ohio as the primary business location, and enrollment is by an FMB banker. Recorded as MI with that caveat, not as a contractual or exclusive Michigan rule.",
+      "verified_first_party": false,
+      "targeting_verified_first_party": true,
+      "inference": true,
+      "confidence": "moderate",
+      "observed_on": "2026-11-28",
+      "geography": "included_states",
+      "geography_states": [
+        "MI"
+      ],
+      "geography_note": "Michigan-targeted campaign (MICH-BUS offer page firstmerchants.com/switch-mibus, 2026-11-28): Michigan is a moderate-confidence targeting inference from the campaign page, not a stated residence or business-location rule. The page's contact form asks for the primary business location (Indiana, Michigan or Ohio); that is where the business is located, not the owner's household residence. Enrollment is through an FMB banker, who must confirm availability for a business outside Michigan.",
+      "geography_alternatives": "Michigan is a moderate-confidence campaign-targeting inference, not a stated business-location rule: the campaign contact form also offers Indiana or Ohio as the business's primary location, and an FMB banker must confirm availability for a business located outside Michigan."
+    },
+    {
+      "offer_id": "union-savings-essential-debit-savings-250",
+      "bank_name": "Union Savings Bank",
+      "account_name": "Essential Checking + Essential Savings, no direct deposit ($100 debit card + $150 savings)",
+      "geography_scope": "personal applicant residence (online application channel)",
+      "source_url": "https://b221172241.account-open.online-banking-services.com/openaccount/?externalProductIds=48250#!/acctopening",
+      "quoted_supporting_evidence": "Resident of Connecticut, or New York counties of Dutchess, Putnam, or Westchester",
+      "evidence_method": "Historical audit group 003 (t_96e20c38; reconciled t_139322d9): Union Savings Bank's public online account-opening eligibility screen for Essential Checking, captured 2026-11-28. Online channel only; branch-application eligibility is not stated and is not claimed. The NY county limit is in geography_note, so every match stays needs-review.",
+      "verified_first_party": true,
+      "verified_on": "2026-11-28",
+      "geography": "included_states",
+      "geography_states": [
+        "CT",
+        "NY"
+      ],
+      "geography_note": "Online application eligibility (USB online account-opening page for Essential Checking, 2026-11-28): Resident of Connecticut, or New York counties of Dutchess, Putnam, or Westchester; U.S. citizen, age 18 or older, Social Security number and valid ID also required. Only those three New York counties qualify online. Branch-application eligibility outside this online rule is not stated.",
+      "geography_alternatives": "Branch application: eligibility outside the online residence rule (Connecticut, or Dutchess, Putnam or Westchester County, New York) is not stated; confirm with Union Savings Bank before applying in a branch."
     }
   ],
   "notes": [
