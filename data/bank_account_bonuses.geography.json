@@ -2941,6 +2941,367 @@
       "geography_note": "Offer terms (read 2026-11-30): \"This promotional cash bonus offer is available online and at FNBO-branded branch locations in counties served by First National Bank of Omaha (“FNBO”).\" The county list is not published; FNBO's site lists locations in Colorado, Illinois, Iowa, Kansas, Nebraska, South Dakota, Texas and Wyoming, and the site checks coverage by ZIP code. Confirm the business's county is served.",
       "inference": true,
       "confidence": "moderate"
+    },
+    {
+      "offer_id": "hancock-whitney-business-merchant-1000",
+      "bank_name": "Hancock Whitney",
+      "account_name": "Essential Business Checking + Merchant Services ($500 merchant tier)",
+      "geography_scope": "business account opened with a banker or at a financial center (branch-footprint inference)",
+      "source_url": "https://www.hancockwhitney.com/26-acq-sb",
+      "quoted_supporting_evidence": "Complete the form at the top to have a banker contact you for an appointment. Or stop by one of your local financial centers.",
+      "evidence_method": "First-party offer page and location finder read 2026-11-30. The state rule is inferred from the banker/financial-center opening step and the branch network.",
+      "verified_first_party": false,
+      "verified_on": "2026-11-30",
+      "geography": "included_states",
+      "geography_states": [
+        "AL",
+        "FL",
+        "LA",
+        "MS",
+        "TX"
+      ],
+      "geography_note": "Offer steps (read 2026-11-30): \"Complete the form at the top to have a banker contact you for an appointment. Or stop by one of your local financial centers.\" Hancock Whitney's location finder lists financial centers in Alabama, Florida, Louisiana, Mississippi and Texas. The offer states no business-location rule.",
+      "inference": true,
+      "confidence": "moderate"
+    },
+    {
+      "offer_id": "hancock-whitney-business-merchant-1250",
+      "bank_name": "Hancock Whitney",
+      "account_name": "Essential Business Checking + Merchant Services ($750 merchant tier)",
+      "geography_scope": "business account opened with a banker or at a financial center (branch-footprint inference)",
+      "source_url": "https://www.hancockwhitney.com/26-acq-sb",
+      "quoted_supporting_evidence": "Complete the form at the top to have a banker contact you for an appointment. Or stop by one of your local financial centers.",
+      "evidence_method": "First-party offer page and location finder read 2026-11-30. The state rule is inferred from the banker/financial-center opening step and the branch network.",
+      "verified_first_party": false,
+      "verified_on": "2026-11-30",
+      "geography": "included_states",
+      "geography_states": [
+        "AL",
+        "FL",
+        "LA",
+        "MS",
+        "TX"
+      ],
+      "geography_note": "Offer steps (read 2026-11-30): \"Complete the form at the top to have a banker contact you for an appointment. Or stop by one of your local financial centers.\" Hancock Whitney's location finder lists financial centers in Alabama, Florida, Louisiana, Mississippi and Texas. The offer states no business-location rule.",
+      "inference": true,
+      "confidence": "moderate"
+    },
+    {
+      "offer_id": "keypoint-elite-business-500",
+      "bank_name": "KeyPoint Credit Union",
+      "account_name": "Elite Business Checking - BUS26",
+      "geography_scope": "business account opened at a KeyPoint branch (branch-footprint inference)",
+      "source_url": "https://kpcu.com/business/banking/business-checking-accounts",
+      "quoted_supporting_evidence": "Offer available in-branch only and may be cancelled at any time.",
+      "evidence_method": "First-party offer page read 2026-11-30. The state rule is inferred from the in-branch requirement and the California branch area named on the page.",
+      "verified_first_party": false,
+      "verified_on": "2026-11-30",
+      "geography": "included_states",
+      "geography_states": [
+        "CA"
+      ],
+      "geography_note": "Offer terms (read 2026-11-30): \"Offer available in-branch only and may be cancelled at any time.\" KeyPoint Business Membership is required; the page describes KeyPoint as serving businesses in the San Francisco Bay Area and Santa Barbara County. The offer states no business-location rule.",
+      "inference": true,
+      "confidence": "moderate"
+    },
+    {
+      "offer_id": "waterstone-business-300-base",
+      "bank_name": "WaterStone Bank",
+      "account_name": "Business Interest Checking ($5,000 tier) - base",
+      "geography_scope": "business account opened at a WaterStone branch (branch-footprint inference)",
+      "source_url": "https://www.wsbonline.com/business/business-special-offers",
+      "quoted_supporting_evidence": "To open an account, schedule an appointment to meet with a banker at one of our branch locations.",
+      "evidence_method": "First-party offer page read 2026-11-30. The state rule is inferred from the in-branch appointment step and the Wisconsin-only branch network named on the page.",
+      "verified_first_party": false,
+      "verified_on": "2026-11-30",
+      "geography": "included_states",
+      "geography_states": [
+        "WI"
+      ],
+      "geography_note": "Offer steps (read 2026-11-30): \"To open an account, schedule an appointment to meet with a banker at one of our branch locations.\" The same page says WaterStone has 14 locations across Milwaukee, Waukesha, and Washington counties. The offer states no business-location rule.",
+      "inference": true,
+      "confidence": "moderate"
+    },
+    {
+      "offer_id": "waterstone-business-300-merchant",
+      "bank_name": "WaterStone Bank",
+      "account_name": "Business Interest Checking ($5,000 tier) - merchant",
+      "geography_scope": "business account opened at a WaterStone branch (branch-footprint inference)",
+      "source_url": "https://www.wsbonline.com/business/business-special-offers",
+      "quoted_supporting_evidence": "To open an account, schedule an appointment to meet with a banker at one of our branch locations.",
+      "evidence_method": "First-party offer page read 2026-11-30. The state rule is inferred from the in-branch appointment step and the Wisconsin-only branch network named on the page.",
+      "verified_first_party": false,
+      "verified_on": "2026-11-30",
+      "geography": "included_states",
+      "geography_states": [
+        "WI"
+      ],
+      "geography_note": "Offer steps (read 2026-11-30): \"To open an account, schedule an appointment to meet with a banker at one of our branch locations.\" The same page says WaterStone has 14 locations across Milwaukee, Waukesha, and Washington counties. The offer states no business-location rule.",
+      "inference": true,
+      "confidence": "moderate"
+    },
+    {
+      "offer_id": "waterstone-business-300-positive-pay",
+      "bank_name": "WaterStone Bank",
+      "account_name": "Business Interest Checking ($5,000 tier) - positive-pay",
+      "geography_scope": "business account opened at a WaterStone branch (branch-footprint inference)",
+      "source_url": "https://www.wsbonline.com/business/business-special-offers",
+      "quoted_supporting_evidence": "To open an account, schedule an appointment to meet with a banker at one of our branch locations.",
+      "evidence_method": "First-party offer page read 2026-11-30. The state rule is inferred from the in-branch appointment step and the Wisconsin-only branch network named on the page.",
+      "verified_first_party": false,
+      "verified_on": "2026-11-30",
+      "geography": "included_states",
+      "geography_states": [
+        "WI"
+      ],
+      "geography_note": "Offer steps (read 2026-11-30): \"To open an account, schedule an appointment to meet with a banker at one of our branch locations.\" The same page says WaterStone has 14 locations across Milwaukee, Waukesha, and Washington counties. The offer states no business-location rule.",
+      "inference": true,
+      "confidence": "moderate"
+    },
+    {
+      "offer_id": "waterstone-business-300-positive-pay-merchant",
+      "bank_name": "WaterStone Bank",
+      "account_name": "Business Interest Checking ($5,000 tier) - positive-pay-merchant",
+      "geography_scope": "business account opened at a WaterStone branch (branch-footprint inference)",
+      "source_url": "https://www.wsbonline.com/business/business-special-offers",
+      "quoted_supporting_evidence": "To open an account, schedule an appointment to meet with a banker at one of our branch locations.",
+      "evidence_method": "First-party offer page read 2026-11-30. The state rule is inferred from the in-branch appointment step and the Wisconsin-only branch network named on the page.",
+      "verified_first_party": false,
+      "verified_on": "2026-11-30",
+      "geography": "included_states",
+      "geography_states": [
+        "WI"
+      ],
+      "geography_note": "Offer steps (read 2026-11-30): \"To open an account, schedule an appointment to meet with a banker at one of our branch locations.\" The same page says WaterStone has 14 locations across Milwaukee, Waukesha, and Washington counties. The offer states no business-location rule.",
+      "inference": true,
+      "confidence": "moderate"
+    },
+    {
+      "offer_id": "waterstone-business-500-base",
+      "bank_name": "WaterStone Bank",
+      "account_name": "Business Interest Checking ($25,000 tier) - base",
+      "geography_scope": "business account opened at a WaterStone branch (branch-footprint inference)",
+      "source_url": "https://www.wsbonline.com/business/business-special-offers",
+      "quoted_supporting_evidence": "To open an account, schedule an appointment to meet with a banker at one of our branch locations.",
+      "evidence_method": "First-party offer page read 2026-11-30. The state rule is inferred from the in-branch appointment step and the Wisconsin-only branch network named on the page.",
+      "verified_first_party": false,
+      "verified_on": "2026-11-30",
+      "geography": "included_states",
+      "geography_states": [
+        "WI"
+      ],
+      "geography_note": "Offer steps (read 2026-11-30): \"To open an account, schedule an appointment to meet with a banker at one of our branch locations.\" The same page says WaterStone has 14 locations across Milwaukee, Waukesha, and Washington counties. The offer states no business-location rule.",
+      "inference": true,
+      "confidence": "moderate"
+    },
+    {
+      "offer_id": "waterstone-business-500-merchant",
+      "bank_name": "WaterStone Bank",
+      "account_name": "Business Interest Checking ($25,000 tier) - merchant",
+      "geography_scope": "business account opened at a WaterStone branch (branch-footprint inference)",
+      "source_url": "https://www.wsbonline.com/business/business-special-offers",
+      "quoted_supporting_evidence": "To open an account, schedule an appointment to meet with a banker at one of our branch locations.",
+      "evidence_method": "First-party offer page read 2026-11-30. The state rule is inferred from the in-branch appointment step and the Wisconsin-only branch network named on the page.",
+      "verified_first_party": false,
+      "verified_on": "2026-11-30",
+      "geography": "included_states",
+      "geography_states": [
+        "WI"
+      ],
+      "geography_note": "Offer steps (read 2026-11-30): \"To open an account, schedule an appointment to meet with a banker at one of our branch locations.\" The same page says WaterStone has 14 locations across Milwaukee, Waukesha, and Washington counties. The offer states no business-location rule.",
+      "inference": true,
+      "confidence": "moderate"
+    },
+    {
+      "offer_id": "waterstone-business-500-positive-pay",
+      "bank_name": "WaterStone Bank",
+      "account_name": "Business Interest Checking ($25,000 tier) - positive-pay",
+      "geography_scope": "business account opened at a WaterStone branch (branch-footprint inference)",
+      "source_url": "https://www.wsbonline.com/business/business-special-offers",
+      "quoted_supporting_evidence": "To open an account, schedule an appointment to meet with a banker at one of our branch locations.",
+      "evidence_method": "First-party offer page read 2026-11-30. The state rule is inferred from the in-branch appointment step and the Wisconsin-only branch network named on the page.",
+      "verified_first_party": false,
+      "verified_on": "2026-11-30",
+      "geography": "included_states",
+      "geography_states": [
+        "WI"
+      ],
+      "geography_note": "Offer steps (read 2026-11-30): \"To open an account, schedule an appointment to meet with a banker at one of our branch locations.\" The same page says WaterStone has 14 locations across Milwaukee, Waukesha, and Washington counties. The offer states no business-location rule.",
+      "inference": true,
+      "confidence": "moderate"
+    },
+    {
+      "offer_id": "waterstone-business-500-positive-pay-merchant",
+      "bank_name": "WaterStone Bank",
+      "account_name": "Business Interest Checking ($25,000 tier) - positive-pay-merchant",
+      "geography_scope": "business account opened at a WaterStone branch (branch-footprint inference)",
+      "source_url": "https://www.wsbonline.com/business/business-special-offers",
+      "quoted_supporting_evidence": "To open an account, schedule an appointment to meet with a banker at one of our branch locations.",
+      "evidence_method": "First-party offer page read 2026-11-30. The state rule is inferred from the in-branch appointment step and the Wisconsin-only branch network named on the page.",
+      "verified_first_party": false,
+      "verified_on": "2026-11-30",
+      "geography": "included_states",
+      "geography_states": [
+        "WI"
+      ],
+      "geography_note": "Offer steps (read 2026-11-30): \"To open an account, schedule an appointment to meet with a banker at one of our branch locations.\" The same page says WaterStone has 14 locations across Milwaukee, Waukesha, and Washington counties. The offer states no business-location rule.",
+      "inference": true,
+      "confidence": "moderate"
+    },
+    {
+      "offer_id": "waterstone-business-700-base",
+      "bank_name": "WaterStone Bank",
+      "account_name": "Business Interest Checking ($50,000 tier) - base",
+      "geography_scope": "business account opened at a WaterStone branch (branch-footprint inference)",
+      "source_url": "https://www.wsbonline.com/business/business-special-offers",
+      "quoted_supporting_evidence": "To open an account, schedule an appointment to meet with a banker at one of our branch locations.",
+      "evidence_method": "First-party offer page read 2026-11-30. The state rule is inferred from the in-branch appointment step and the Wisconsin-only branch network named on the page.",
+      "verified_first_party": false,
+      "verified_on": "2026-11-30",
+      "geography": "included_states",
+      "geography_states": [
+        "WI"
+      ],
+      "geography_note": "Offer steps (read 2026-11-30): \"To open an account, schedule an appointment to meet with a banker at one of our branch locations.\" The same page says WaterStone has 14 locations across Milwaukee, Waukesha, and Washington counties. The offer states no business-location rule.",
+      "inference": true,
+      "confidence": "moderate"
+    },
+    {
+      "offer_id": "waterstone-business-700-merchant",
+      "bank_name": "WaterStone Bank",
+      "account_name": "Business Interest Checking ($50,000 tier) - merchant",
+      "geography_scope": "business account opened at a WaterStone branch (branch-footprint inference)",
+      "source_url": "https://www.wsbonline.com/business/business-special-offers",
+      "quoted_supporting_evidence": "To open an account, schedule an appointment to meet with a banker at one of our branch locations.",
+      "evidence_method": "First-party offer page read 2026-11-30. The state rule is inferred from the in-branch appointment step and the Wisconsin-only branch network named on the page.",
+      "verified_first_party": false,
+      "verified_on": "2026-11-30",
+      "geography": "included_states",
+      "geography_states": [
+        "WI"
+      ],
+      "geography_note": "Offer steps (read 2026-11-30): \"To open an account, schedule an appointment to meet with a banker at one of our branch locations.\" The same page says WaterStone has 14 locations across Milwaukee, Waukesha, and Washington counties. The offer states no business-location rule.",
+      "inference": true,
+      "confidence": "moderate"
+    },
+    {
+      "offer_id": "waterstone-business-700-positive-pay",
+      "bank_name": "WaterStone Bank",
+      "account_name": "Business Interest Checking ($50,000 tier) - positive-pay",
+      "geography_scope": "business account opened at a WaterStone branch (branch-footprint inference)",
+      "source_url": "https://www.wsbonline.com/business/business-special-offers",
+      "quoted_supporting_evidence": "To open an account, schedule an appointment to meet with a banker at one of our branch locations.",
+      "evidence_method": "First-party offer page read 2026-11-30. The state rule is inferred from the in-branch appointment step and the Wisconsin-only branch network named on the page.",
+      "verified_first_party": false,
+      "verified_on": "2026-11-30",
+      "geography": "included_states",
+      "geography_states": [
+        "WI"
+      ],
+      "geography_note": "Offer steps (read 2026-11-30): \"To open an account, schedule an appointment to meet with a banker at one of our branch locations.\" The same page says WaterStone has 14 locations across Milwaukee, Waukesha, and Washington counties. The offer states no business-location rule.",
+      "inference": true,
+      "confidence": "moderate"
+    },
+    {
+      "offer_id": "waterstone-business-700-positive-pay-merchant",
+      "bank_name": "WaterStone Bank",
+      "account_name": "Business Interest Checking ($50,000 tier) - positive-pay-merchant",
+      "geography_scope": "business account opened at a WaterStone branch (branch-footprint inference)",
+      "source_url": "https://www.wsbonline.com/business/business-special-offers",
+      "quoted_supporting_evidence": "To open an account, schedule an appointment to meet with a banker at one of our branch locations.",
+      "evidence_method": "First-party offer page read 2026-11-30. The state rule is inferred from the in-branch appointment step and the Wisconsin-only branch network named on the page.",
+      "verified_first_party": false,
+      "verified_on": "2026-11-30",
+      "geography": "included_states",
+      "geography_states": [
+        "WI"
+      ],
+      "geography_note": "Offer steps (read 2026-11-30): \"To open an account, schedule an appointment to meet with a banker at one of our branch locations.\" The same page says WaterStone has 14 locations across Milwaukee, Waukesha, and Washington counties. The offer states no business-location rule.",
+      "inference": true,
+      "confidence": "moderate"
+    },
+    {
+      "offer_id": "midfirst-bank-momentum-business-checking-300",
+      "bank_name": "MidFirst Bank",
+      "account_name": "Momentum Business Checking",
+      "geography_scope": "business account opened at a MidFirst branch in the listed states (branch requirement; no business-location rule stated)",
+      "source_url": "https://www.midfirst.com/business-offer",
+      "quoted_supporting_evidence": "Account must be opened at a MidFirst branch in AZ, OK or TX; no business-location rule is stated.",
+      "evidence_method": "Structured from the audited geography_note already recorded for this row; the offer page read 2026-11-30 still shows the offer but the branch-state sentence was not re-located in the extracted text.",
+      "verified_first_party": false,
+      "verified_on": "2026-11-30",
+      "geography": "included_states",
+      "geography_states": [
+        "AZ",
+        "OK",
+        "TX"
+      ],
+      "geography_note": "Account must be opened at a MidFirst branch in AZ, OK or TX; no business-location rule is stated.",
+      "inference": true,
+      "confidence": "moderate"
+    },
+    {
+      "offer_id": "fulton-bank-simply-checking-targeted-digital-ad-offer-400",
+      "bank_name": "Fulton Bank",
+      "account_name": "Simply Checking targeted digital-ad offer",
+      "geography_scope": "personal applicant residence (service-area term; state list taken from the Fulton business offer row)",
+      "source_url": "https://www.fultonbank.com/offers/simply-checking",
+      "quoted_supporting_evidence": "Fulton Bank does not offer products and services to individuals who live outside of our service area.",
+      "evidence_method": "First-party offer page read 2026-11-30 states the service-area restriction; the state list is carried over from the audited fulton-business-500 row.",
+      "verified_first_party": false,
+      "verified_on": "2026-11-30",
+      "geography": "included_states",
+      "geography_states": [
+        "DC",
+        "DE",
+        "MD",
+        "NJ",
+        "PA",
+        "VA"
+      ],
+      "geography_note": "Offer terms (read 2026-11-30): \"Fulton Bank does not offer products and services to individuals who live outside of our service area.\" The page does not list the service area; the states are those recorded for Fulton's business checking offer (DE, DC, MD, NJ, PA, VA). The offer is also limited to people who reached the page from a Fulton digital ad and must be opened online.",
+      "inference": true,
+      "confidence": "moderate"
+    },
+    {
+      "offer_id": "trunorth-bank-get-real-checking-initial-dd-reward-150",
+      "bank_name": "TruNorth Bank",
+      "account_name": "Get Real Checking initial DD reward",
+      "geography_scope": "personal account opened at a TruNorth office (branch-footprint inference)",
+      "source_url": "https://trunorthbank.com/landing/specials/",
+      "quoted_supporting_evidence": "Specials available at any TruNorth Bank office for a limited time and may be withdrawn without notice.",
+      "evidence_method": "First-party specials page and locations page read 2026-11-30. The state rule is inferred from the at-any-office term and the office list.",
+      "verified_first_party": false,
+      "verified_on": "2026-11-30",
+      "geography": "included_states",
+      "geography_states": [
+        "CT",
+        "MA",
+        "NH"
+      ],
+      "geography_note": "Offer terms (read 2026-11-30): \"Specials available at any TruNorth Bank office for a limited time and may be withdrawn without notice.\" TruNorth's locations page lists offices in Massachusetts, Connecticut and New Hampshire. The offer states no residence rule.",
+      "inference": true,
+      "confidence": "moderate"
+    },
+    {
+      "offer_id": "trunorth-bank-get-real-checking-initial-and-loyalty-total-300",
+      "bank_name": "TruNorth Bank",
+      "account_name": "Get Real Checking initial and loyalty total",
+      "geography_scope": "personal account opened at a TruNorth office (branch-footprint inference)",
+      "source_url": "https://trunorthbank.com/landing/specials/",
+      "quoted_supporting_evidence": "Specials available at any TruNorth Bank office for a limited time and may be withdrawn without notice.",
+      "evidence_method": "First-party specials page and locations page read 2026-11-30. The state rule is inferred from the at-any-office term and the office list.",
+      "verified_first_party": false,
+      "verified_on": "2026-11-30",
+      "geography": "included_states",
+      "geography_states": [
+        "CT",
+        "MA",
+        "NH"
+      ],
+      "geography_note": "Offer terms (read 2026-11-30): \"Specials available at any TruNorth Bank office for a limited time and may be withdrawn without notice.\" TruNorth's locations page lists offices in Massachusetts, Connecticut and New Hampshire. The offer states no residence rule.",
+      "inference": true,
+      "confidence": "moderate"
     }
   ],
   "notes": [
