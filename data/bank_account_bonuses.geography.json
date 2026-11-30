@@ -3302,6 +3302,545 @@
       "geography_note": "Offer terms (read 2026-11-30): \"Specials available at any TruNorth Bank office for a limited time and may be withdrawn without notice.\" TruNorth's locations page lists offices in Massachusetts, Connecticut and New Hampshire. The offer states no residence rule.",
       "inference": true,
       "confidence": "moderate"
+    },
+    {
+      "offer_id": "unity-bank-everyday-checking-300",
+      "bank_name": "Unity Bank",
+      "account_name": "Everyday Checking",
+      "geography_scope": "personal applicant residence for online account opening",
+      "source_url": "https://www.unitybank.com/onlineaccountopening",
+      "quoted_supporting_evidence": "At this time, account opening is limited to residents of New Jersey, Pennsylvania, and New York.",
+      "evidence_method": "First-party page read 2026-11-30.",
+      "verified_first_party": true,
+      "verified_on": "2026-11-30",
+      "geography": "included_states",
+      "geography_states": [
+        "NJ",
+        "NY",
+        "PA"
+      ],
+      "geography_note": "Unity Bank online account opening notice (read 2026-11-30): \"At this time, account opening is limited to residents of New Jersey, Pennsylvania, and New York.\""
+    },
+    {
+      "offer_id": "unity-bank-rewards-checking-400",
+      "bank_name": "Unity Bank",
+      "account_name": "Rewards Checking",
+      "geography_scope": "personal applicant residence for online account opening",
+      "source_url": "https://www.unitybank.com/onlineaccountopening",
+      "quoted_supporting_evidence": "At this time, account opening is limited to residents of New Jersey, Pennsylvania, and New York.",
+      "evidence_method": "First-party page read 2026-11-30.",
+      "verified_first_party": true,
+      "verified_on": "2026-11-30",
+      "geography": "included_states",
+      "geography_states": [
+        "NJ",
+        "NY",
+        "PA"
+      ],
+      "geography_note": "Unity Bank online account opening notice (read 2026-11-30): \"At this time, account opening is limited to residents of New Jersey, Pennsylvania, and New York.\""
+    },
+    {
+      "offer_id": "cn-4suits-300",
+      "bank_name": "C&N Bank",
+      "account_name": "Checking (4SUITS tier 1)",
+      "geography_scope": "applicant in a C&N market-area county (county-level rule recorded at state level)",
+      "source_url": "https://www.cnbankpa.com/Campaigns/4Suits",
+      "quoted_supporting_evidence": "Offer valid for applicable counties in our C&N Market Area",
+      "evidence_method": "First-party offer page and corporate profile (https://www.cnbankpa.com/About/Investor-Relations/C-N-Corporate-Profile) read 2026-11-30.",
+      "verified_first_party": true,
+      "verified_on": "2026-11-30",
+      "geography": "included_states",
+      "geography_states": [
+        "NY",
+        "PA"
+      ],
+      "geography_note": "Offer terms (read 2026-11-30): \"Offer valid for applicable counties in our C&N Market Area\". C&N's corporate profile lists offices in Bradford, Cameron, Lycoming, Potter, Sullivan, Tioga, Union, Snyder, Northumberland, Bucks, York, Lancaster and Chester counties in Pennsylvania and Steuben and Chemung counties in New York. The rule is by county, so not all of either state qualifies."
+    },
+    {
+      "offer_id": "cn-4suits-600",
+      "bank_name": "C&N Bank",
+      "account_name": "Checking + Savings (4SUITS tier 2)",
+      "geography_scope": "applicant in a C&N market-area county (county-level rule recorded at state level)",
+      "source_url": "https://www.cnbankpa.com/Campaigns/4Suits",
+      "quoted_supporting_evidence": "Offer valid for applicable counties in our C&N Market Area",
+      "evidence_method": "First-party offer page and corporate profile (https://www.cnbankpa.com/About/Investor-Relations/C-N-Corporate-Profile) read 2026-11-30.",
+      "verified_first_party": true,
+      "verified_on": "2026-11-30",
+      "geography": "included_states",
+      "geography_states": [
+        "NY",
+        "PA"
+      ],
+      "geography_note": "Offer terms (read 2026-11-30): \"Offer valid for applicable counties in our C&N Market Area\". C&N's corporate profile lists offices in Bradford, Cameron, Lycoming, Potter, Sullivan, Tioga, Union, Snyder, Northumberland, Bucks, York, Lancaster and Chester counties in Pennsylvania and Steuben and Chemung counties in New York. The rule is by county, so not all of either state qualifies."
+    },
+    {
+      "offer_id": "cn-4suits-600-heloc",
+      "bank_name": "C&N Bank",
+      "account_name": "Checking + HELOC (4SUITS tier 2)",
+      "geography_scope": "applicant in a C&N market-area county (county-level rule recorded at state level)",
+      "source_url": "https://www.cnbankpa.com/Campaigns/4Suits",
+      "quoted_supporting_evidence": "Offer valid for applicable counties in our C&N Market Area",
+      "evidence_method": "First-party offer page and corporate profile (https://www.cnbankpa.com/About/Investor-Relations/C-N-Corporate-Profile) read 2026-11-30.",
+      "verified_first_party": true,
+      "verified_on": "2026-11-30",
+      "geography": "included_states",
+      "geography_states": [
+        "NY",
+        "PA"
+      ],
+      "geography_note": "Offer terms (read 2026-11-30): \"Offer valid for applicable counties in our C&N Market Area\". C&N's corporate profile lists offices in Bradford, Cameron, Lycoming, Potter, Sullivan, Tioga, Union, Snyder, Northumberland, Bucks, York, Lancaster and Chester counties in Pennsylvania and Steuben and Chemung counties in New York. The rule is by county, so not all of either state qualifies."
+    },
+    {
+      "offer_id": "cn-4suits-1000-heloc",
+      "bank_name": "C&N Bank",
+      "account_name": "Checking + Savings + HELOC (4SUITS tier 3)",
+      "geography_scope": "applicant in a C&N market-area county (county-level rule recorded at state level)",
+      "source_url": "https://www.cnbankpa.com/Campaigns/4Suits",
+      "quoted_supporting_evidence": "Offer valid for applicable counties in our C&N Market Area",
+      "evidence_method": "First-party offer page and corporate profile (https://www.cnbankpa.com/About/Investor-Relations/C-N-Corporate-Profile) read 2026-11-30.",
+      "verified_first_party": true,
+      "verified_on": "2026-11-30",
+      "geography": "included_states",
+      "geography_states": [
+        "NY",
+        "PA"
+      ],
+      "geography_note": "Offer terms (read 2026-11-30): \"Offer valid for applicable counties in our C&N Market Area\". C&N's corporate profile lists offices in Bradford, Cameron, Lycoming, Potter, Sullivan, Tioga, Union, Snyder, Northumberland, Bucks, York, Lancaster and Chester counties in Pennsylvania and Steuben and Chemung counties in New York. The rule is by county, so not all of either state qualifies."
+    },
+    {
+      "offer_id": "bankhometown-get-real-150",
+      "bank_name": "bankHometown",
+      "account_name": "Get Real Checking (initial reward)",
+      "geography_scope": "personal account opened at a TruNorth office (branch-footprint inference)",
+      "source_url": "https://trunorthbank.com/landing/specials/",
+      "quoted_supporting_evidence": "Specials available at any TruNorth Bank office for a limited time and may be withdrawn without notice.",
+      "evidence_method": "First-party specials page and locations page read 2026-11-30. The state rule is inferred from the at-any-office term and the office list.",
+      "verified_first_party": false,
+      "verified_on": "2026-11-30",
+      "geography": "included_states",
+      "geography_states": [
+        "CT",
+        "MA",
+        "NH"
+      ],
+      "geography_note": "bankHometown now operates as TruNorth Bank; the offer URL redirects to trunorthbank.com. TruNorth specials terms (read 2026-11-30): \"Specials available at any TruNorth Bank office for a limited time and may be withdrawn without notice.\" TruNorth's locations page lists offices in Massachusetts, Connecticut and New Hampshire. The offer states no residence rule.",
+      "inference": true,
+      "confidence": "moderate"
+    },
+    {
+      "offer_id": "bankhometown-get-real-300",
+      "bank_name": "bankHometown",
+      "account_name": "Get Real Checking (initial + loyalty)",
+      "geography_scope": "personal account opened at a TruNorth office (branch-footprint inference)",
+      "source_url": "https://trunorthbank.com/landing/specials/",
+      "quoted_supporting_evidence": "Specials available at any TruNorth Bank office for a limited time and may be withdrawn without notice.",
+      "evidence_method": "First-party specials page and locations page read 2026-11-30. The state rule is inferred from the at-any-office term and the office list.",
+      "verified_first_party": false,
+      "verified_on": "2026-11-30",
+      "geography": "included_states",
+      "geography_states": [
+        "CT",
+        "MA",
+        "NH"
+      ],
+      "geography_note": "bankHometown now operates as TruNorth Bank; the offer URL redirects to trunorthbank.com. TruNorth specials terms (read 2026-11-30): \"Specials available at any TruNorth Bank office for a limited time and may be withdrawn without notice.\" TruNorth's locations page lists offices in Massachusetts, Connecticut and New Hampshire. The offer states no residence rule.",
+      "inference": true,
+      "confidence": "moderate"
+    },
+    {
+      "offer_id": "numerica-bonus-checking-300",
+      "bank_name": "Numerica Credit Union",
+      "account_name": "Bonus Checking",
+      "geography_scope": "credit union field of membership (live, work or worship)",
+      "source_url": "https://www.numericacu.com/membership",
+      "quoted_supporting_evidence": "I live, work, or worship in Washington state. I live, work, or worship in North Idaho. I'm related to or live with someone who is eligible.",
+      "evidence_method": "First-party page read 2026-11-30.",
+      "verified_first_party": true,
+      "verified_on": "2026-11-30",
+      "geography": "included_states",
+      "geography_states": [
+        "ID",
+        "WA"
+      ],
+      "geography_note": "Numerica membership page (read 2026-11-30): eligible if you live, work or worship in Washington state or North Idaho. Only North Idaho qualifies, not the whole state.",
+      "geography_alternatives": "Being related to or living with someone who is eligible also qualifies, wherever you live."
+    },
+    {
+      "offer_id": "frontwave-new-member-350",
+      "bank_name": "Frontwave Credit Union",
+      "account_name": "Checking + Savings",
+      "geography_scope": "offer eligibility by county of residence, work or school",
+      "source_url": "https://www.frontwavecu.com/new-member",
+      "quoted_supporting_evidence": "Offer available to new Frontwave members age 18 or older who live, work, or attend school in San Diego, Riverside, Imperial or San Bernardino counties, or who qualify through a Select Employer Group (SEG) or military affiliation.",
+      "evidence_method": "First-party page read 2026-11-30.",
+      "verified_first_party": true,
+      "verified_on": "2026-11-30",
+      "geography": "included_states",
+      "geography_states": [
+        "CA"
+      ],
+      "geography_note": "Offer terms (read 2026-11-30): \"Offer available to new Frontwave members age 18 or older who live, work, or attend school in San Diego, Riverside, Imperial or San Bernardino counties, or who qualify through a Select Employer Group (SEG) or military affiliation.\" The rule is by county, so most of California does not qualify.",
+      "geography_alternatives": "Qualifying through a Select Employer Group or military affiliation is allowed regardless of county."
+    },
+    {
+      "offer_id": "metro-checking-200",
+      "bank_name": "Metro Credit Union",
+      "account_name": "Metro Checking",
+      "geography_scope": "credit union field of membership (county list)",
+      "source_url": "https://www.metrocu.org/personal/how-do-i-become-a-member",
+      "quoted_supporting_evidence": "You’re eligible for membership at Metro Credit Union if you live, work, go to school, or have a place of business in: Essex, Middlesex, Norfolk, Suffolk, Worcester, Plymouth, Barnstable, Bristol, Franklin, Hampshire, and Hampden County, Massachusetts Hillsborough, Rockingham, Cheshire, Merrimack and Strafford County, New Hampshire",
+      "evidence_method": "First-party page read 2026-11-30.",
+      "verified_first_party": true,
+      "verified_on": "2026-11-30",
+      "geography": "included_states",
+      "geography_states": [
+        "MA",
+        "NH"
+      ],
+      "geography_note": "Metro membership page (read 2026-11-30): live, work, go to school or have a place of business in Essex, Middlesex, Norfolk, Suffolk, Worcester, Plymouth, Barnstable, Bristol, Franklin, Hampshire or Hampden County, MA, or Hillsborough, Rockingham, Cheshire, Merrimack or Strafford County, NH.",
+      "geography_alternatives": "Family of current Metro members can join regardless of where they live; employees of Metro@work employers also qualify."
+    },
+    {
+      "offer_id": "bankers-trust-breakfree-plus-400",
+      "bank_name": "Bankers Trust",
+      "account_name": "BreakFree Checking Plus",
+      "geography_scope": "personal account opened in person at a branch (branch-footprint inference)",
+      "source_url": "https://www.bankerstrust.com/breakfree-checking-plus-with-400-bonus/",
+      "quoted_supporting_evidence": "To be eligible for the bonus, you must open a BreakFree Checking Plus account (“Bonus Account”) in person at a branch",
+      "evidence_method": "First-party offer page and locations page read 2026-11-30. The state rule is inferred from the in-person requirement and the branch list.",
+      "verified_first_party": false,
+      "verified_on": "2026-11-30",
+      "geography": "included_states",
+      "geography_states": [
+        "AZ",
+        "IA",
+        "NE"
+      ],
+      "geography_note": "Offer terms (read 2026-11-30): \"To be eligible for the bonus, you must open a BreakFree Checking Plus account (“Bonus Account”) in person at a branch\". Bankers Trust's locations page lists branches in Iowa, Nebraska and Arizona. The offer states no residence rule.",
+      "inference": true,
+      "confidence": "moderate"
+    },
+    {
+      "offer_id": "travis-free-checking-275",
+      "bank_name": "Travis Credit Union",
+      "account_name": "Free Checking ($1500 DD tier)",
+      "geography_scope": "credit union field of membership (county list)",
+      "source_url": "https://www.traviscu.org/personal/open-your-new-tcu-account/",
+      "quoted_supporting_evidence": "Everyone who lives, works, worships or attends school Solano, Yolo, Contra Costa, Merced, Napa, Alameda, Colusa, Placer, Sacramento, San Joaquin, Sonoma and Stanislaus counties Military and civilian personnel of Travis Air Force Base Immediate family members of current members",
+      "evidence_method": "First-party page read 2026-11-30.",
+      "verified_first_party": true,
+      "verified_on": "2026-11-30",
+      "geography": "included_states",
+      "geography_states": [
+        "CA"
+      ],
+      "geography_note": "Travis membership rules (read 2026-11-30): live, work, worship or attend school in Solano, Yolo, Contra Costa, Merced, Napa, Alameda, Colusa, Placer, Sacramento, San Joaquin, Sonoma or Stanislaus County, CA. The rule is by county, so most of California does not qualify.",
+      "geography_alternatives": "Military and civilian personnel of Travis Air Force Base and immediate family of current members can join regardless of county."
+    },
+    {
+      "offer_id": "travis-free-checking-375",
+      "bank_name": "Travis Credit Union",
+      "account_name": "Free Checking ($5000 DD tier)",
+      "geography_scope": "credit union field of membership (county list)",
+      "source_url": "https://www.traviscu.org/personal/open-your-new-tcu-account/",
+      "quoted_supporting_evidence": "Everyone who lives, works, worships or attends school Solano, Yolo, Contra Costa, Merced, Napa, Alameda, Colusa, Placer, Sacramento, San Joaquin, Sonoma and Stanislaus counties Military and civilian personnel of Travis Air Force Base Immediate family members of current members",
+      "evidence_method": "First-party page read 2026-11-30.",
+      "verified_first_party": true,
+      "verified_on": "2026-11-30",
+      "geography": "included_states",
+      "geography_states": [
+        "CA"
+      ],
+      "geography_note": "Travis membership rules (read 2026-11-30): live, work, worship or attend school in Solano, Yolo, Contra Costa, Merced, Napa, Alameda, Colusa, Placer, Sacramento, San Joaquin, Sonoma or Stanislaus County, CA. The rule is by county, so most of California does not qualify.",
+      "geography_alternatives": "Military and civilian personnel of Travis Air Force Base and immediate family of current members can join regardless of county."
+    },
+    {
+      "offer_id": "travis-free-checking-475",
+      "bank_name": "Travis Credit Union",
+      "account_name": "Free Checking ($10000 DD tier)",
+      "geography_scope": "credit union field of membership (county list)",
+      "source_url": "https://www.traviscu.org/personal/open-your-new-tcu-account/",
+      "quoted_supporting_evidence": "Everyone who lives, works, worships or attends school Solano, Yolo, Contra Costa, Merced, Napa, Alameda, Colusa, Placer, Sacramento, San Joaquin, Sonoma and Stanislaus counties Military and civilian personnel of Travis Air Force Base Immediate family members of current members",
+      "evidence_method": "First-party page read 2026-11-30.",
+      "verified_first_party": true,
+      "verified_on": "2026-11-30",
+      "geography": "included_states",
+      "geography_states": [
+        "CA"
+      ],
+      "geography_note": "Travis membership rules (read 2026-11-30): live, work, worship or attend school in Solano, Yolo, Contra Costa, Merced, Napa, Alameda, Colusa, Placer, Sacramento, San Joaquin, Sonoma or Stanislaus County, CA. The rule is by county, so most of California does not qualify.",
+      "geography_alternatives": "Military and civilian personnel of Travis Air Force Base and immediate family of current members can join regardless of county."
+    },
+    {
+      "offer_id": "first-commonwealth-fcu-cashback-400",
+      "bank_name": "First Commonwealth Federal Credit Union",
+      "account_name": "Cashback Checking",
+      "geography_scope": "credit union field of membership (service area, or PA/NJ residents via American Consumer Council)",
+      "source_url": "https://www.firstcomcu.org/membership.html",
+      "quoted_supporting_evidence": "Belong to or join the American Consumer Council . If you are a consumer who lives in Pennsylvania or New Jersey, you may be eligible for credit union membership through the ACC.",
+      "evidence_method": "First-party page read 2026-11-30.",
+      "verified_first_party": true,
+      "verified_on": "2026-11-30",
+      "geography": "included_states",
+      "geography_states": [
+        "NJ",
+        "PA"
+      ],
+      "geography_note": "First Commonwealth membership page (read 2026-11-30): live, work, worship or attend school in its service areas in parts of PA and NJ (Lehigh, Northampton, Berks and Carbon County areas, and Warren County, NJ), or live in Pennsylvania or New Jersey and join the American Consumer Council.",
+      "geography_alternatives": "Employees of Employer Partners and immediate family of members or Employer Partner employees also qualify."
+    },
+    {
+      "offer_id": "keypoint-money4me-50",
+      "bank_name": "KeyPoint Credit Union",
+      "account_name": "Money4Me (1 consecutive DD months)",
+      "geography_scope": "credit union field of membership (county list)",
+      "source_url": "https://kpcu.com/celebrate-early-paydays",
+      "quoted_supporting_evidence": "Membership: live, work, worship or attend school in Alameda, Contra Costa, El Dorado, Monterey, Placer, Sacramento, San Benito, San Mateo, Santa Barbara, Santa Clara or Ventura (designated areas) County, CA; work for a listed employer or a Greater Irvine Chamber of Commerce member company; be immediate family or household of a member; or join the Financial Fitness Association free, which requires in-person identification by KeyPoint staff or a KeyPoint retail-financing partner.",
+      "evidence_method": "Structured on 2026-11-30 from the membership rule already recorded in this row during an earlier audit; not re-read.",
+      "verified_first_party": false,
+      "verified_on": "2026-11-30",
+      "geography": "included_states",
+      "geography_states": [
+        "CA"
+      ],
+      "geography_note": "Membership: live, work, worship or attend school in Alameda, Contra Costa, El Dorado, Monterey, Placer, Sacramento, San Benito, San Mateo, Santa Barbara, Santa Clara or Ventura (designated areas) County, CA; work for a listed employer or a Greater Irvine Chamber of Commerce member company; be immediate family or household of a member; or join the Financial Fitness Association free, which requires in-person identification by KeyPoint staff or a KeyPoint retail-financing partner.",
+      "geography_alternatives": "Working for a listed employer or a Greater Irvine Chamber of Commerce member company, or being immediate family or household of a member, also qualifies. The Financial Fitness Association route requires in-person identification by KeyPoint staff or a retail-financing partner."
+    },
+    {
+      "offer_id": "keypoint-money4me-100",
+      "bank_name": "KeyPoint Credit Union",
+      "account_name": "Money4Me (2 consecutive DD months)",
+      "geography_scope": "credit union field of membership (county list)",
+      "source_url": "https://kpcu.com/celebrate-early-paydays",
+      "quoted_supporting_evidence": "Membership: live, work, worship or attend school in Alameda, Contra Costa, El Dorado, Monterey, Placer, Sacramento, San Benito, San Mateo, Santa Barbara, Santa Clara or Ventura (designated areas) County, CA; work for a listed employer or a Greater Irvine Chamber of Commerce member company; be immediate family or household of a member; or join the Financial Fitness Association free, which requires in-person identification by KeyPoint staff or a KeyPoint retail-financing partner.",
+      "evidence_method": "Structured on 2026-11-30 from the membership rule already recorded in this row during an earlier audit; not re-read.",
+      "verified_first_party": false,
+      "verified_on": "2026-11-30",
+      "geography": "included_states",
+      "geography_states": [
+        "CA"
+      ],
+      "geography_note": "Membership: live, work, worship or attend school in Alameda, Contra Costa, El Dorado, Monterey, Placer, Sacramento, San Benito, San Mateo, Santa Barbara, Santa Clara or Ventura (designated areas) County, CA; work for a listed employer or a Greater Irvine Chamber of Commerce member company; be immediate family or household of a member; or join the Financial Fitness Association free, which requires in-person identification by KeyPoint staff or a KeyPoint retail-financing partner.",
+      "geography_alternatives": "Working for a listed employer or a Greater Irvine Chamber of Commerce member company, or being immediate family or household of a member, also qualifies. The Financial Fitness Association route requires in-person identification by KeyPoint staff or a retail-financing partner."
+    },
+    {
+      "offer_id": "keypoint-money4me-150",
+      "bank_name": "KeyPoint Credit Union",
+      "account_name": "Money4Me (3 consecutive DD months)",
+      "geography_scope": "credit union field of membership (county list)",
+      "source_url": "https://kpcu.com/celebrate-early-paydays",
+      "quoted_supporting_evidence": "Membership: live, work, worship or attend school in Alameda, Contra Costa, El Dorado, Monterey, Placer, Sacramento, San Benito, San Mateo, Santa Barbara, Santa Clara or Ventura (designated areas) County, CA; work for a listed employer or a Greater Irvine Chamber of Commerce member company; be immediate family or household of a member; or join the Financial Fitness Association free, which requires in-person identification by KeyPoint staff or a KeyPoint retail-financing partner.",
+      "evidence_method": "Structured on 2026-11-30 from the membership rule already recorded in this row during an earlier audit; not re-read.",
+      "verified_first_party": false,
+      "verified_on": "2026-11-30",
+      "geography": "included_states",
+      "geography_states": [
+        "CA"
+      ],
+      "geography_note": "Membership: live, work, worship or attend school in Alameda, Contra Costa, El Dorado, Monterey, Placer, Sacramento, San Benito, San Mateo, Santa Barbara, Santa Clara or Ventura (designated areas) County, CA; work for a listed employer or a Greater Irvine Chamber of Commerce member company; be immediate family or household of a member; or join the Financial Fitness Association free, which requires in-person identification by KeyPoint staff or a KeyPoint retail-financing partner.",
+      "geography_alternatives": "Working for a listed employer or a Greater Irvine Chamber of Commerce member company, or being immediate family or household of a member, also qualifies. The Financial Fitness Association route requires in-person identification by KeyPoint staff or a retail-financing partner."
+    },
+    {
+      "offer_id": "keypoint-money4me-200",
+      "bank_name": "KeyPoint Credit Union",
+      "account_name": "Money4Me (4 consecutive DD months)",
+      "geography_scope": "credit union field of membership (county list)",
+      "source_url": "https://kpcu.com/celebrate-early-paydays",
+      "quoted_supporting_evidence": "Membership: live, work, worship or attend school in Alameda, Contra Costa, El Dorado, Monterey, Placer, Sacramento, San Benito, San Mateo, Santa Barbara, Santa Clara or Ventura (designated areas) County, CA; work for a listed employer or a Greater Irvine Chamber of Commerce member company; be immediate family or household of a member; or join the Financial Fitness Association free, which requires in-person identification by KeyPoint staff or a KeyPoint retail-financing partner.",
+      "evidence_method": "Structured on 2026-11-30 from the membership rule already recorded in this row during an earlier audit; not re-read.",
+      "verified_first_party": false,
+      "verified_on": "2026-11-30",
+      "geography": "included_states",
+      "geography_states": [
+        "CA"
+      ],
+      "geography_note": "Membership: live, work, worship or attend school in Alameda, Contra Costa, El Dorado, Monterey, Placer, Sacramento, San Benito, San Mateo, Santa Barbara, Santa Clara or Ventura (designated areas) County, CA; work for a listed employer or a Greater Irvine Chamber of Commerce member company; be immediate family or household of a member; or join the Financial Fitness Association free, which requires in-person identification by KeyPoint staff or a KeyPoint retail-financing partner.",
+      "geography_alternatives": "Working for a listed employer or a Greater Irvine Chamber of Commerce member company, or being immediate family or household of a member, also qualifies. The Financial Fitness Association route requires in-person identification by KeyPoint staff or a retail-financing partner."
+    },
+    {
+      "offer_id": "keypoint-money4me-250",
+      "bank_name": "KeyPoint Credit Union",
+      "account_name": "Money4Me (5 consecutive DD months)",
+      "geography_scope": "credit union field of membership (county list)",
+      "source_url": "https://kpcu.com/celebrate-early-paydays",
+      "quoted_supporting_evidence": "Membership: live, work, worship or attend school in Alameda, Contra Costa, El Dorado, Monterey, Placer, Sacramento, San Benito, San Mateo, Santa Barbara, Santa Clara or Ventura (designated areas) County, CA; work for a listed employer or a Greater Irvine Chamber of Commerce member company; be immediate family or household of a member; or join the Financial Fitness Association free, which requires in-person identification by KeyPoint staff or a KeyPoint retail-financing partner.",
+      "evidence_method": "Structured on 2026-11-30 from the membership rule already recorded in this row during an earlier audit; not re-read.",
+      "verified_first_party": false,
+      "verified_on": "2026-11-30",
+      "geography": "included_states",
+      "geography_states": [
+        "CA"
+      ],
+      "geography_note": "Membership: live, work, worship or attend school in Alameda, Contra Costa, El Dorado, Monterey, Placer, Sacramento, San Benito, San Mateo, Santa Barbara, Santa Clara or Ventura (designated areas) County, CA; work for a listed employer or a Greater Irvine Chamber of Commerce member company; be immediate family or household of a member; or join the Financial Fitness Association free, which requires in-person identification by KeyPoint staff or a KeyPoint retail-financing partner.",
+      "geography_alternatives": "Working for a listed employer or a Greater Irvine Chamber of Commerce member company, or being immediate family or household of a member, also qualifies. The Financial Fitness Association route requires in-person identification by KeyPoint staff or a retail-financing partner."
+    },
+    {
+      "offer_id": "keypoint-money4me-300",
+      "bank_name": "KeyPoint Credit Union",
+      "account_name": "Money4Me (6 consecutive DD months)",
+      "geography_scope": "credit union field of membership (county list)",
+      "source_url": "https://kpcu.com/celebrate-early-paydays",
+      "quoted_supporting_evidence": "Membership: live, work, worship or attend school in Alameda, Contra Costa, El Dorado, Monterey, Placer, Sacramento, San Benito, San Mateo, Santa Barbara, Santa Clara or Ventura (designated areas) County, CA; work for a listed employer or a Greater Irvine Chamber of Commerce member company; be immediate family or household of a member; or join the Financial Fitness Association free, which requires in-person identification by KeyPoint staff or a KeyPoint retail-financing partner.",
+      "evidence_method": "Structured on 2026-11-30 from the membership rule already recorded in this row during an earlier audit; not re-read.",
+      "verified_first_party": false,
+      "verified_on": "2026-11-30",
+      "geography": "included_states",
+      "geography_states": [
+        "CA"
+      ],
+      "geography_note": "Membership: live, work, worship or attend school in Alameda, Contra Costa, El Dorado, Monterey, Placer, Sacramento, San Benito, San Mateo, Santa Barbara, Santa Clara or Ventura (designated areas) County, CA; work for a listed employer or a Greater Irvine Chamber of Commerce member company; be immediate family or household of a member; or join the Financial Fitness Association free, which requires in-person identification by KeyPoint staff or a KeyPoint retail-financing partner.",
+      "geography_alternatives": "Working for a listed employer or a Greater Irvine Chamber of Commerce member company, or being immediate family or household of a member, also qualifies. The Financial Fitness Association route requires in-person identification by KeyPoint staff or a retail-financing partner."
+    },
+    {
+      "offer_id": "union-savings-basic-450",
+      "bank_name": "Union Savings Bank",
+      "account_name": "Basic Business Checking",
+      "geography_scope": "business account opened at a branch (branch-footprint inference)",
+      "source_url": "https://www.unionsavings.com/business-banking/business-checking-account-ct/",
+      "quoted_supporting_evidence": "Open an Account at a Branch Today",
+      "evidence_method": "First-party business checking page and locations page read 2026-11-30; the original bonus URL now redirects there. The state rule is inferred from branch-only opening and the branch list.",
+      "verified_first_party": false,
+      "verified_on": "2026-11-30",
+      "geography": "included_states",
+      "geography_states": [
+        "CT"
+      ],
+      "geography_note": "Union Savings Bank's business checking page (read 2026-11-30) offers branch opening only (\"Open an Account at a Branch Today\"), and its locations page lists only Connecticut branches. The offer states no business-location rule.",
+      "inference": true,
+      "confidence": "moderate"
+    },
+    {
+      "offer_id": "union-savings-relationship-450",
+      "bank_name": "Union Savings Bank",
+      "account_name": "Business Relationship Checking",
+      "geography_scope": "business account opened at a branch (branch-footprint inference)",
+      "source_url": "https://www.unionsavings.com/business-banking/business-checking-account-ct/",
+      "quoted_supporting_evidence": "Open an Account at a Branch Today",
+      "evidence_method": "First-party business checking page and locations page read 2026-11-30; the original bonus URL now redirects there. The state rule is inferred from branch-only opening and the branch list.",
+      "verified_first_party": false,
+      "verified_on": "2026-11-30",
+      "geography": "included_states",
+      "geography_states": [
+        "CT"
+      ],
+      "geography_note": "Union Savings Bank's business checking page (read 2026-11-30) offers branch opening only (\"Open an Account at a Branch Today\"), and its locations page lists only Connecticut branches. The offer states no business-location rule.",
+      "inference": true,
+      "confidence": "moderate"
+    },
+    {
+      "offer_id": "westmark-true-blue-25",
+      "bank_name": "Westmark Credit Union",
+      "account_name": "True Blue Spend",
+      "geography_scope": "credit union field of membership (employment in 34 Idaho counties)",
+      "source_url": "https://www.westmark.org/membership/",
+      "quoted_supporting_evidence": "Employed by or retired from one of our several hundred Member Firms, employer groups, or associations. A blood relative of a current Westmark member. Employed by or retired from most employers located in one of our 34 counties throughout Idaho.",
+      "evidence_method": "First-party page read 2026-11-30.",
+      "verified_first_party": true,
+      "verified_on": "2026-11-30",
+      "geography": "included_states",
+      "geography_states": [
+        "ID"
+      ],
+      "geography_note": "Westmark membership page (read 2026-11-30): membership is through working for (or retiring from) most employers in one of its 34 Idaho counties, a member firm or association, or being a blood relative of a member. The geographic route is by work location, not residence.",
+      "geography_alternatives": "Employees or retirees of Westmark member firms, employer groups or associations, and blood relatives of members, qualify regardless of location."
+    },
+    {
+      "offer_id": "westmark-true-blue-50",
+      "bank_name": "Westmark Credit Union",
+      "account_name": "True Blue Spend",
+      "geography_scope": "credit union field of membership (employment in 34 Idaho counties)",
+      "source_url": "https://www.westmark.org/membership/",
+      "quoted_supporting_evidence": "Employed by or retired from one of our several hundred Member Firms, employer groups, or associations. A blood relative of a current Westmark member. Employed by or retired from most employers located in one of our 34 counties throughout Idaho.",
+      "evidence_method": "First-party page read 2026-11-30.",
+      "verified_first_party": true,
+      "verified_on": "2026-11-30",
+      "geography": "included_states",
+      "geography_states": [
+        "ID"
+      ],
+      "geography_note": "Westmark membership page (read 2026-11-30): membership is through working for (or retiring from) most employers in one of its 34 Idaho counties, a member firm or association, or being a blood relative of a member. The geographic route is by work location, not residence.",
+      "geography_alternatives": "Employees or retirees of Westmark member firms, employer groups or associations, and blood relatives of members, qualify regardless of location."
+    },
+    {
+      "offer_id": "westmark-true-blue-150",
+      "bank_name": "Westmark Credit Union",
+      "account_name": "True Blue Spend",
+      "geography_scope": "credit union field of membership (employment in 34 Idaho counties)",
+      "source_url": "https://www.westmark.org/membership/",
+      "quoted_supporting_evidence": "Employed by or retired from one of our several hundred Member Firms, employer groups, or associations. A blood relative of a current Westmark member. Employed by or retired from most employers located in one of our 34 counties throughout Idaho.",
+      "evidence_method": "First-party page read 2026-11-30.",
+      "verified_first_party": true,
+      "verified_on": "2026-11-30",
+      "geography": "included_states",
+      "geography_states": [
+        "ID"
+      ],
+      "geography_note": "Westmark membership page (read 2026-11-30): membership is through working for (or retiring from) most employers in one of its 34 Idaho counties, a member firm or association, or being a blood relative of a member. The geographic route is by work location, not residence.",
+      "geography_alternatives": "Employees or retirees of Westmark member firms, employer groups or associations, and blood relatives of members, qualify regardless of location."
+    },
+    {
+      "offer_id": "heritage-community-opening-100",
+      "bank_name": "Heritage Community Credit Union",
+      "account_name": "New Checking (opening)",
+      "geography_scope": "credit union field of membership (five counties, or any California resident via Financial Fitness Association)",
+      "source_url": "https://www.heritageccu.com/lp/winner.html",
+      "quoted_supporting_evidence": "Membership: live, work, worship or attend school in Sacramento, Placer, El Dorado, Yolo or San Joaquin County (CA), or any California resident who joins the Financial Fitness Association ($8 a year).",
+      "evidence_method": "Structured on 2026-11-30 from the membership rule already recorded in this row during an earlier audit; the offer page read today says only \"Membership eligibility requirements apply.\"",
+      "verified_first_party": false,
+      "verified_on": "2026-11-30",
+      "geography": "included_states",
+      "geography_states": [
+        "CA"
+      ],
+      "geography_note": "Membership: live, work, worship or attend school in Sacramento, Placer, El Dorado, Yolo or San Joaquin County (CA), or any California resident who joins the Financial Fitness Association ($8 a year)."
+    },
+    {
+      "offer_id": "heritage-community-debit-300",
+      "bank_name": "Heritage Community Credit Union",
+      "account_name": "New Checking (debit)",
+      "geography_scope": "credit union field of membership (five counties, or any California resident via Financial Fitness Association)",
+      "source_url": "https://www.heritageccu.com/lp/winner.html",
+      "quoted_supporting_evidence": "Membership: live, work, worship or attend school in Sacramento, Placer, El Dorado, Yolo or San Joaquin County (CA), or any California resident who joins the Financial Fitness Association ($8 a year).",
+      "evidence_method": "Structured on 2026-11-30 from the membership rule already recorded in this row during an earlier audit; the offer page read today says only \"Membership eligibility requirements apply.\"",
+      "verified_first_party": false,
+      "verified_on": "2026-11-30",
+      "geography": "included_states",
+      "geography_states": [
+        "CA"
+      ],
+      "geography_note": "Membership: live, work, worship or attend school in Sacramento, Placer, El Dorado, Yolo or San Joaquin County (CA), or any California resident who joins the Financial Fitness Association ($8 a year)."
+    },
+    {
+      "offer_id": "heritage-community-dd-300",
+      "bank_name": "Heritage Community Credit Union",
+      "account_name": "New Checking (dd)",
+      "geography_scope": "credit union field of membership (five counties, or any California resident via Financial Fitness Association)",
+      "source_url": "https://www.heritageccu.com/lp/winner.html",
+      "quoted_supporting_evidence": "Membership: live, work, worship or attend school in Sacramento, Placer, El Dorado, Yolo or San Joaquin County (CA), or any California resident who joins the Financial Fitness Association ($8 a year).",
+      "evidence_method": "Structured on 2026-11-30 from the membership rule already recorded in this row during an earlier audit; the offer page read today says only \"Membership eligibility requirements apply.\"",
+      "verified_first_party": false,
+      "verified_on": "2026-11-30",
+      "geography": "included_states",
+      "geography_states": [
+        "CA"
+      ],
+      "geography_note": "Membership: live, work, worship or attend school in Sacramento, Placer, El Dorado, Yolo or San Joaquin County (CA), or any California resident who joins the Financial Fitness Association ($8 a year)."
+    },
+    {
+      "offer_id": "heritage-community-combined-500",
+      "bank_name": "Heritage Community Credit Union",
+      "account_name": "New Checking (combined)",
+      "geography_scope": "credit union field of membership (five counties, or any California resident via Financial Fitness Association)",
+      "source_url": "https://www.heritageccu.com/lp/winner.html",
+      "quoted_supporting_evidence": "Membership: live, work, worship or attend school in Sacramento, Placer, El Dorado, Yolo or San Joaquin County (CA), or any California resident who joins the Financial Fitness Association ($8 a year).",
+      "evidence_method": "Structured on 2026-11-30 from the membership rule already recorded in this row during an earlier audit; the offer page read today says only \"Membership eligibility requirements apply.\"",
+      "verified_first_party": false,
+      "verified_on": "2026-11-30",
+      "geography": "included_states",
+      "geography_states": [
+        "CA"
+      ],
+      "geography_note": "Membership: live, work, worship or attend school in Sacramento, Placer, El Dorado, Yolo or San Joaquin County (CA), or any California resident who joins the Financial Fitness Association ($8 a year)."
     }
   ],
   "notes": [
